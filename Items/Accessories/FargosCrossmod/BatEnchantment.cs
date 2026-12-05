@@ -43,9 +43,8 @@ namespace NimblesThrowingStuff.Items.Accessories.FargosCrossmod
                 recipe.AddIngredient(ModContent.ItemType<BatMask>());
                 recipe.AddIngredient(ModContent.ItemType<BatMail>());
                 recipe.AddIngredient(ModContent.ItemType<BatBoots>());
-                recipe.AddIngredient(ItemID.ChainKnife, 1);
                 recipe.AddIngredient(ItemID.DepthMeter, 1);
-                recipe.AddIngredient(ItemID.BatBat, 1);
+				//Bat Bat and Chain Knife used to be in the recipe, but those are part of Fargo's recipes already
                 recipe.AddTile(TileID.DemonAltar);
                 recipe.Register();
             }

@@ -18,7 +18,6 @@ namespace NimblesThrowingStuff.Items.Armor
         public override void SetStaticDefaults()
         {
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
-            // Tooltip.SetDefault("Increases thrown critical strike chance by 6%");
         }
 
         public override void SetDefaults()
@@ -27,7 +26,7 @@ namespace NimblesThrowingStuff.Items.Armor
             Item.height = 18;
             Item.value = 20000;
             Item.rare = ItemRarityID.Blue;
-            Item.defense = 3; // The Defence value for this piece of armour.
+            Item.defense = 3; 
         }
         public override void UpdateEquip(Player player)
         {
