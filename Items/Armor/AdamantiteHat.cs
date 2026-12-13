@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.ModLoader;
 using Terraria.ID;
@@ -35,7 +36,7 @@ namespace NimblesThrowingStuff.Items.Armor
         }
         public override void UpdateArmorSet(Player player)
         {
-            player.setBonus = "33% chance to not consume weapons";
+            player.setBonus = "33% chance to not consume throwing weapons";
             player.ThrownCost33 = true;
         }
         public override void UpdateEquip(Player player)
@@ -43,9 +44,13 @@ namespace NimblesThrowingStuff.Items.Armor
             player.GetDamage(DamageClass.Throwing) += 0.24f;
             player.GetCritChance(DamageClass.Throwing) += 8;
         }
+		public override void ArmorSetShadows(Player player)
+		{
+			player.armorEffectDrawOutlines = true;
+		}
 
 
-        public override void AddRecipes()
+		public override void AddRecipes()
         {
             Recipe recipe = CreateRecipe();
             recipe.AddIngredient(391, 12);

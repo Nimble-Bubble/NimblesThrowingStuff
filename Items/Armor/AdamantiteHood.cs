@@ -43,6 +43,10 @@ namespace NimblesThrowingStuff.Items.Armor
             player.GetDamage(DamageClass.Summon) += 0.09f;
             player.maxMinions += 1;
         }
+		public override void ArmorSetShadows (Player player)
+		{
+			player.armorEffectDrawOutlines = true;
+		}
 
 
         public override void AddRecipes()
