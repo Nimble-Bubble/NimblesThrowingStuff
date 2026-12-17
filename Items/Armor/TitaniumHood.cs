@@ -16,7 +16,6 @@ namespace NimblesThrowingStuff.Items.Armor
         public override void SetStaticDefaults()
         {
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
-            // Tooltip.SetDefault("Increases minion damage by 10% and minion slots by 1");
         }
 
         public override void SetDefaults()
@@ -25,7 +24,7 @@ namespace NimblesThrowingStuff.Items.Armor
             Item.height = 26;
             Item.value = 150000;
             Item.rare = ItemRarityID.LightRed;
-            Item.defense = 2; // The Defence value for this piece of armour.
+            Item.defense = 2;
         }
 
         public override bool IsArmorSet(Item head, Item body, Item legs)

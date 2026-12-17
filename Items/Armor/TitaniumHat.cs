@@ -16,8 +16,6 @@ namespace NimblesThrowingStuff.Items.Armor
         public override void SetStaticDefaults()
         {
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
-            // DisplayName.SetDefault("Titanium Hat");
-                // Tooltip.SetDefault("Increases thrown damage by 21% and thrown critical strike chance by 12%");
         }
 
         public override void SetDefaults()
@@ -26,7 +24,7 @@ namespace NimblesThrowingStuff.Items.Armor
             Item.height = 22;
             Item.value = 150000;
             Item.rare = ItemRarityID.LightRed;
-            Item.defense = 11; // The Defence value for this piece of armour.
+            Item.defense = 11;
         }
 
         public override bool IsArmorSet(Item head, Item body, Item legs)
