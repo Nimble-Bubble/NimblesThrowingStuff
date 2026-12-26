@@ -1875,12 +1875,11 @@ Mods: {
 			}
 
 			HealingArrow: {
-				DisplayName: Healing Arrow
+				DisplayName: Sanguine Arrow
 				Tooltip:
 					'''
-					Heals you by a small amount depending on the damage dealt
-					You can't heal more than 5 HP with one arrow
-					Healing effect is unrelated to lifesteal cooldown
+					Heals you by up to 5 HP on hit, depending on the damage dealt
+					Healing effect is unaffected by lifesteal cooldown
 					'''
 			}
 
